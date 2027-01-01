@@ -1,0 +1,112 @@
+example,
+.example {
+// Complex graphics styles
+  .bar-chart {
+  padding: 1rem;
+    background: rgb(255, 255, 255);
+    display: grid;
+    column-gap: 1rem;
+    grid-template-columns: 1fr 1fr 1fr;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 4px 1px;
+    grid-template-rows: auto 300px;
+    }
+
+
+    // Bar Chart Description Term styles
+    .bar-chart dt {
+    grid-column: span 3;
+    height: 1rem;
+    }
+
+
+    // Bar Chart Description Details styles
+    .bar-chart dd {
+    display: grid;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    height: attr(data-value px);
+    align-self: end;
+    grid-template-rows: auto 3rem;
+    background: rgb(103, 103, 103);
+    border-radius: 0.25rem 0.25rem 0px 0px;
+    }
+
+
+    // Bar Chart Description Details Value styles
+    .bar-chart dd .value {
+    display: block;
+    grid-row: 1;
+    font-weight: bold;
+    border-radius: 0.25rem 0.25rem 0px 0px;
+    padding: 1rem;
+    font-size: 1rem;
+    }
+
+    // Bar Chart Description Details Value styles
+    .bar-chart dd .date {
+    display: block;
+    grid-row: 2;
+    padding: 1rem 0px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    border-radius: 0px 0px 0.25rem 0.25rem;
+    background: rgb(50, 50, 52);
+    }
+
+    details {
+  display: block;
+  margin-bottom: 0;
+  padding: 16px;
+  background-color: rgb(255, 255, 255);
+  color: rgb(50, 50, 52);
+  font-family: teleneo-medium, sans-serif;
+  font-size: 16px;
+
+  summary {
+    display: grid;
+    padding: 16px 8px 16px 0;
+    cursor: pointer;
+    font-weight: 400;
+    list-style: inside none disclosure-open;
+
+    // Removes the default focus outline if necessary
+    &:focus {
+      outline: none;
+    }
+  }
+
+  table#sales-breakdown {
+    margin-top: 0;
+    // Table-specific styles would go here
+  }
+}
+
+    #sales-breakdown {
+  display: table;
+  width: 100%;
+  margin-bottom: 1rem;
+  border-collapse: collapse;
+  border-spacing: 0;
+  background-color: rgb(255, 255, 255);
+  color: rgb(50, 50, 52);
+  font-family: teleneo-medium, sans-serif;
+  font-size: 16px;
+
+  thead {
+    th {
+      padding: 9.6px 16px 6.4px 1px;
+      text-align: left;
+      border-bottom: 0px none rgb(50, 50, 52);
+    }
+  }
+
+
+  tbody {
+    td {
+      padding: 9.6px 16px 6.4px 1px;
+      border-bottom: 0px none rgb(50, 50, 52);
+       }
+      }
+    }
+
+  }
